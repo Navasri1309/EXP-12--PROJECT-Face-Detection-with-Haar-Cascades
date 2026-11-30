@@ -193,10 +193,9 @@ else:
 ### I) ROI Segmentation :
 
 <img width="350" height="457" alt="image" src="https://github.com/user-attachments/assets/30b5b4b0-6140-45f1-acca-24d3957cfa76" />
-
-
+<br>
 <img width="356" height="430" alt="image" src="https://github.com/user-attachments/assets/2df65e83-1f0e-47a5-867c-c5f0d2bbf2dc" />
-
+</br>
 
 ### II) Handwriting Detection
 
