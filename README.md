@@ -192,7 +192,7 @@ else:
 
 ### I) ROI Segmentation :
 
-<img width="451" height="456" alt="image" src="https://github.com/user-attachments/assets/3221261c-9838-48e0-8fc1-9ba18eccb13b" />
+<img width="350" height="457" alt="image" src="https://github.com/user-attachments/assets/30b5b4b0-6140-45f1-acca-24d3957cfa76" />
 <img width="356" height="430" alt="image" src="https://github.com/user-attachments/assets/2df65e83-1f0e-47a5-867c-c5f0d2bbf2dc" />
 
 
